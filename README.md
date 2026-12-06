@@ -70,9 +70,6 @@ pancho-stephanie-portfolio/
 ├── images/
 │   ├── profile.jpg
 │   └── project images
-└── screenshots/
-    ├── desktop.png
-    └── mobile.png
 ```
 
 ## Data-Driven Test
