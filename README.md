@@ -12,7 +12,7 @@ The website uses JavaScript's `fetch()` method to retrieve the JSON data and dyn
 ## Links
 
 - **GitHub Repository:** https://github.com/steffyypeaia/stephanie-pancho-portfolio
-- **Live Website:** https://steffyypeaia.github.io/pancho-stephanie-portfolio/
+- **Live Website:**  https://steffyypeaia.github.io/stephanie-pancho-portfolio/
 
 ## Technologies Used
 
