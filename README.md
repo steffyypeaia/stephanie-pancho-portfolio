@@ -68,8 +68,8 @@ pancho-stephanie-portfolio/
 ├── js/
 │   └── script.js
 ├── images/
-│   ├── profile.jpg
-│   └── project images
+    ├── profile.jpg
+    └── project images
 ```
 
 ## Data-Driven Test
