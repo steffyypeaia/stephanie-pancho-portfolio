@@ -34,7 +34,7 @@
   "socialLinks": [
     { "label": "GitHub", "url": "https://github.com/steffyypeaia" },
     { "label": "LinkedIn", "url": "https://www.linkedin.com/in/panchoS" },
-    { "label": "Facebook", "url": "https://www.facebook.com/stephanie.pancho.2024/" }
+    { "label": "Facebook", "url": "https://www.facebook.com/stephanie.pancho.2024" }
   ],
   "skills": [
     { "category": "Languages and tools", "items": ["Python", "PyTorch", "torchvision", "Google Colab", "HTML", "CSS", "JavaScript", "GitHub"] },
