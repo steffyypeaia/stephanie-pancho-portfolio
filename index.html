@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio</title>
+<meta name="description" content="Personal portfolio website.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" id="brand"></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteNav">
+      <span class="menu-bars" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="Sections">
+      <a href="#about" data-nav="about">About</a>
+      <a href="#projects" data-nav="projects">Projects</a>
+      <a href="#skills" data-nav="skills">Skills</a>
+      <a href="#education" data-nav="education">Education</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch between light and dark theme">
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="status wrap" id="status" role="status" aria-live="polite">
+    <span class="spinner" aria-hidden="true"></span>
+    <p id="statusText">Loading portfolio…</p>
+  </div>
+  <noscript><p class="wrap status-noscript">This portfolio needs JavaScript enabled to load its content.</p></noscript>
+
+  <section class="hero" id="hero" aria-labelledby="heroTitle" hidden>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hello"><i></i><span id="heroGreeting"></span></span>
+        <h1 id="heroTitle"></h1>
+        <p class="hero-role" id="heroRole"></p>
+        <p class="hero-lede" id="heroTagline"></p>
+        <ul class="chips" id="heroChips"></ul>
+        <div class="hero-actions" id="heroActions"></div>
+      </div>
+      <figure class="portrait-wrap">
+        <div class="portrait-back" aria-hidden="true"></div>
+        <div class="portrait"><img id="heroImage" alt="" width="800" height="1000"></div>
+        <span class="sticker a" id="stickerA" aria-hidden="true"></span>
+        <span class="sticker b" id="stickerB" aria-hidden="true"></span>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle" hidden>
+    <div class="wrap">
+      <h2 id="aboutTitle">A bit <em>about me</em></h2>
+      <div class="about-grid">
+        <div class="about-copy">
+          <div id="aboutText"></div>
+          <h3 class="mini-title">Interests</h3>
+          <ul class="pills" id="interestList"></ul>
+          <h3 class="mini-title">Goals</h3>
+          <p id="goalsText"></p>
+        </div>
+        <dl class="facts" id="factList"></dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects" aria-labelledby="projectsTitle" hidden>
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="projectsTitle">Selected <em>projects</em></h2>
+        <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+      </div>
+      <label class="search" for="projectSearch">
+        <span class="sr-only">Search projects</span>
+        <input id="projectSearch" type="search" placeholder="Search projects or technologies" autocomplete="off">
+      </label>
+      <p class="no-results" id="noResults" hidden>No projects match your search.</p>
+      <div class="projects" id="projectList"></div>
+    </div>
+  </section>
+
+
+
+  <section class="section" id="skills" aria-labelledby="skillsTitle" hidden>
+    <div class="wrap">
+      <h2 id="skillsTitle">What I <em>work with</em></h2>
+      <div class="skills" id="skillList"></div>
+    </div>
+  </section>
+
+  <section class="section" id="education" aria-labelledby="educationTitle" hidden>
+    <div class="wrap">
+      <h2 id="educationTitle">My <em>education</em></h2>
+      <div class="education" id="educationList"></div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contactTitle" hidden>
+    <div class="wrap">
+      <div class="contact">
+        <h2 id="contactTitle" class="contact-label">Contact</h2>
+        <p class="contact-line"><a id="emailLink" href="#"></a></p>
+        <p class="contact-note" id="contactNote"></p>
+        <div class="contact-actions">
+          <button class="btn btn-primary" id="copyBtn" type="button">Copy email address</button>
+          <span class="copy-status" id="copyStatus" role="status"></span>
+        </div>
+        <ul class="links" id="socialList"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span id="footerText"></span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top" hidden>↑</button>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
