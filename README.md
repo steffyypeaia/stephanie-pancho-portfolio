@@ -11,8 +11,8 @@ The website uses JavaScript's `fetch()` method to retrieve the JSON data and dyn
 
 ## Links
 
-- **GitHub Repository:** https://github.com/YOUR-GITHUB-USERNAME/pancho-stephanie-portfolio
-- **Live Website:** https://YOUR-GITHUB-USERNAME.github.io/pancho-stephanie-portfolio/
+- **GitHub Repository:** https://github.com/steffyypeaia/stephanie-pancho-portfolio
+- **Live Website:** https://steffyypeaia.github.io/pancho-stephanie-portfolio/
 
 ## Technologies Used
 
